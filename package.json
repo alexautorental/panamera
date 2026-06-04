@@ -1,0 +1,13 @@
+{
+  "name": "panamera-color-assistant-hosting",
+  "private": true,
+  "scripts": {
+    "check": "test -f public/index.html && test -d public/panamera_google_assistant_assets && test -d public/panamera_official_assets",
+    "login": "firebase-tools login",
+    "projects": "firebase-tools projects:list",
+    "deploy": "firebase-tools deploy --only hosting"
+  },
+  "devDependencies": {
+    "firebase-tools": "^15.19.1"
+  }
+}
