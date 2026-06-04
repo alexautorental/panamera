@@ -356,20 +356,11 @@
       update();
     }
 
-    function applyColorToPixel(r, g, b, target) {
-      const lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
-      const shade = Math.max(0.22, Math.min(1.32, 0.55 + lum * 0.84));
-      let nr = target.r * shade;
-      let ng = target.g * shade;
-      let nb = target.b * shade;
-      const hi = Math.max(0, lum - 0.68) * 0.85;
-      if (hi > 0) {
-        nr = nr * (1 - hi) + r * hi;
-        ng = ng * (1 - hi) + g * hi;
-        nb = nb * (1 - hi) + b * hi;
-      }
-      return [Math.min(255, nr), Math.min(255, ng), Math.min(255, nb)];
-    }
+    // Photoreal recolor uses luminance gradient-mapping of the real (white) render:
+    //   base luminance -> [deep colored shadow -> pure target -> white clearcoat specular].
+    // This carries the render's true reflections, shading and gloss into any exact color.
+    // Tunables are derived per-color (see precompute in drawPreview) so light and dark
+    // paints both keep form and metallic highlights instead of going flat.
 
     async function drawPreview(color, view) {
       const canvas = document.getElementById("previewCanvas");
@@ -387,12 +378,33 @@
       maskCtx.drawImage(mask, 0, 0, canvas.width, canvas.height);
       const maskData = maskCtx.getImageData(0, 0, canvas.width, canvas.height).data;
       const rgb = color.hex.replace("#", "");
-      const target = { r: parseInt(rgb.slice(0, 2), 16), g: parseInt(rgb.slice(2, 4), 16), b: parseInt(rgb.slice(4, 6), 16) };
+      const tr = parseInt(rgb.slice(0, 2), 16), tg = parseInt(rgb.slice(2, 4), 16), tb = parseInt(rgb.slice(4, 6), 16);
+      // Per-color gradient-map setup
+      const tLum = (0.299 * tr + 0.587 * tg + 0.114 * tb) / 255;   // target brightness 0..1
+      const sr = tr * 0.18, sg = tg * 0.18, sb = tb * 0.18;        // deep shadow = dark version of target
+      const spec = Math.min(0.94, Math.max(0.30, 0.92 - 0.58 * tLum)); // white-blowout strength (less for light paints)
+      const Lp = 0.80;        // base luminance that maps to the pure target color (white body sits ~here)
+      const contrast = 1.5;   // expands shading -> gloss and form
       const d = baseData.data;
       for (let i = 0; i < d.length; i += 4) {
         const a = Math.min(245, maskData[i]) / 255;
         if (a <= 0.01) continue;
-        const [nr, ng, nb] = applyColorToPixel(d[i], d[i + 1], d[i + 2], target);
+        const L = (0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2]) / 255;
+        let x = Lp + (L - Lp) * contrast;
+        if (x < 0) x = 0; else if (x > 1) x = 1;
+        let nr, ng, nb;
+        if (x <= Lp) {
+          const t = x / Lp;                       // shadow -> target
+          nr = sr + (tr - sr) * t;
+          ng = sg + (tg - sg) * t;
+          nb = sb + (tb - sb) * t;
+        } else {
+          let t = (x - Lp) / (1 - Lp);            // target -> white specular
+          t = t * t * spec;
+          nr = tr + (255 - tr) * t;
+          ng = tg + (255 - tg) * t;
+          nb = tb + (255 - tb) * t;
+        }
         d[i] = d[i] * (1 - a) + nr * a;
         d[i + 1] = d[i + 1] * (1 - a) + ng * a;
         d[i + 2] = d[i + 2] * (1 - a) + nb * a;
