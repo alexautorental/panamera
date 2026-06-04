@@ -1,41 +1,46 @@
-# Panamera Color Assistant Firebase Hosting
+# Porsche Panamera — подбор цвета (Color Assistant)
 
-This folder is ready for Google Firebase Hosting.
+Интерактивный подборщик цвета кузова Porsche Panamera для клиентов.
+Открывается на телефоне без установки, без логина, без пароля.
 
-Files:
+## 🔗 Публичная ссылка (live)
 
-- `public/index.html` - interactive color assistant entry page.
-- `public/panamera_google_assistant_assets/` - generated masks, swatches, and base renders.
-- `public/panamera_official_assets/` - exact Porsche factory-color render assets.
-- `firebase.json` - hosting config.
-- `.firebaserc.example` - copy to `.firebaserc` after choosing a Firebase project ID.
-- `deploy_after_login.sh` - deploy helper after Firebase login and project selection.
+**https://alexautorental.github.io/panamera/**
 
-Deploy:
+Прямой deep-link на конкретный цвет и ракурс:
+`https://alexautorental.github.io/panamera/#color=pts-yachting-blue-metallic&view=front-left`
+
+## Что внутри
+
+- 81 цвет, 6 ракурсов (передний 3/4, бок, задний 3/4, сверху, спереди, сзади).
+- 16 заводских цветов — точные Porsche factory renders.
+- 60 PTS + 5 popular — canvas-preview с маской кузова (фон/стекло/диски не перекрашиваются).
+- Фильтры (Factory / PTS / Синие / Зелёные / Красные / Серые / Тёмные / Popular / Избранное), поиск, лента цветов.
+- Избранное (localStorage), fullscreen, «Поделиться» (нативный share на телефоне), копирование выбора.
+- URL-hash сохраняет цвет и ракурс → ссылку можно слать в Telegram.
+
+## Структура
+
+- `public/index.html` — приложение (данные инлайн, без внешних запросов к API).
+- `public/panamera_official_assets/` — заводские рендеры + swatches.
+- `public/panamera_google_assistant_assets/` — base-рендеры, маски, swatches для PTS/popular.
+- `.github/workflows/pages.yml` — авто-деплой папки `public/` на GitHub Pages при push в `main`.
+- `firebase.json`, `.firebaserc.example`, `deploy_after_login.sh` — опциональный деплой на Firebase Hosting.
+
+## Обновить сайт
 
 ```bash
-cd /Users/alex/Documents/Codex/2026-06-04/files-mentioned-by-the-user-media/outputs/panamera_firebase_hosting_site
-npx --yes firebase-tools login
-npx --yes firebase-tools projects:list
-cp .firebaserc.example .firebaserc
+# отредактировать public/index.html (или ассеты), затем:
+git add -A && git commit -m "update" && git push
+# GitHub Actions сам пересоберёт и выложит за ~20 сек
 ```
 
-Edit `.firebaserc` and replace `YOUR_FIREBASE_PROJECT_ID` with the project ID.
+## Кастомный домен panamera.ai-sasha.com (опционально)
 
-```bash
-npx --yes firebase-tools deploy --only hosting
-```
-
-or:
-
-```bash
-./deploy_after_login.sh
-```
-
-After deploy, Firebase returns a public URL such as:
-
-```text
-https://YOUR_FIREBASE_PROJECT_ID.web.app
-```
-
-That is the correct client link: no install, no password, opens directly in the browser.
+1. В Cloudflare DNS добавить CNAME: `panamera` → `alexautorental.github.io` (Proxy status: DNS only / серое облако).
+2. Привязать домен к Pages:
+   ```bash
+   gh api -X PUT repos/alexautorental/panamera/pages -f cname=panamera.ai-sasha.com
+   echo "panamera.ai-sasha.com" > public/CNAME && git add -A && git commit -m "custom domain" && git push
+   ```
+3. Дождаться выпуска сертификата (несколько минут). github.io-ссылка продолжает работать.
