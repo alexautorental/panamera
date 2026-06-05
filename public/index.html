@@ -72,6 +72,8 @@
     .angle-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
     .angle, .filter { min-height: 38px; border: 1px solid var(--line); border-radius: 8px; background: #f7f6f4; cursor: pointer; color: var(--ink); display: inline-flex; align-items: center; justify-content: center; padding: 8px 6px; text-align: center; font-size: 13px; }
     .angle[aria-pressed="true"], .filter[aria-pressed="true"] { border-color: var(--accent); outline: 2px solid color-mix(in srgb, var(--accent), transparent 78%); background: #fff; }
+    .angle:disabled { cursor: not-allowed; color: color-mix(in srgb, var(--muted), transparent 18%); background: #ebe7df; opacity: .62; }
+    .angle:disabled[aria-pressed="true"] { border-color: var(--line); outline: none; background: #ebe7df; }
     .filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 10px; }
     .search { width: 100%; min-height: 38px; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; background: #fbfaf8; color: var(--ink); margin-bottom: 10px; }
     .color-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; max-height: calc(100vh - 330px); overflow: auto; padding-right: 2px; }
@@ -217,6 +219,9 @@
       }
       return exactViews.length ? exactViews : data.views;
     }
+    function viewAvailableForColor(color, view) {
+      return viewsForColor(color).some(item => item.id === view.id);
+    }
     function ensureViewForColor(color) {
       const views = viewsForColor(color);
       if (!views.some(view => view.id === state.view)) state.view = views[0]?.id || data.views[0].id;
@@ -249,14 +254,18 @@
     function renderAngles() {
       const wrap = document.getElementById("angleGrid");
       wrap.innerHTML = "";
-      const views = viewsForColor(activeColor());
-      for (const view of views) {
+      const color = activeColor();
+      for (const view of data.views) {
+        const available = viewAvailableForColor(color, view);
         const button = document.createElement("button");
         button.className = "angle";
         button.type = "button";
+        button.disabled = !available;
         button.textContent = view.label;
+        button.title = available ? view.label : "Для этого цвета доступен только сохраненный официальный ракурс";
         button.setAttribute("aria-pressed", String(view.id === state.view));
-        button.addEventListener("click", () => { state.view = view.id; update(); });
+        button.setAttribute("aria-disabled", String(!available));
+        if (available) button.addEventListener("click", () => { state.view = view.id; update(); });
         wrap.appendChild(button);
       }
     }
