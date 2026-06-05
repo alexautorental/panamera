@@ -8,13 +8,14 @@
 **https://alexautorental.github.io/panamera/**
 
 Прямой deep-link на конкретный цвет и ракурс:
-`https://alexautorental.github.io/panamera/#color=pts-yachting-blue-metallic&view=front-left`
+`https://alexautorental.github.io/panamera/#color=pts-yachting-blue-metallic&view=side`
 
 ## Что внутри
 
-- 81 цвет, 6 ракурсов (передний 3/4, бок, задний 3/4, сверху, спереди, сзади).
-- 16 заводских цветов — точные Porsche factory renders.
-- 60 PTS + 5 popular — canvas-preview с маской кузова (фон/стекло/диски не перекрашиваются).
+- 81 цвет, до 6 ракурсов (для заводских/официальных цветов доступны все 6 ракурсов; для PTS показывается официальный доступный Porsche side-render).
+- 17 заводских/официальных цветов — точные Porsche factory renders (Crayon использует тот же Porsche-код 3H, что и Chalk/Kreide).
+- 59 PTS цветов — официальные Porsche Paint to Sample Panamera renders.
+- 1 PTS AI reference и 4 AI reference — качественные side-only preview на базе Porsche color reference, пока нет подтвержденного Porsche Panamera render.
 - Фильтры (Factory / PTS / Синие / Зелёные / Красные / Серые / Тёмные / Popular / Избранное), поиск, лента цветов.
 - Избранное (localStorage), fullscreen, «Поделиться» (нативный share на телефоне), копирование выбора.
 - URL-hash сохраняет цвет и ракурс → ссылку можно слать в Telegram.
@@ -23,7 +24,7 @@
 
 - `public/index.html` — приложение (данные инлайн, без внешних запросов к API).
 - `public/panamera_official_assets/` — заводские рендеры + swatches.
-- `public/panamera_google_assistant_assets/` — base-рендеры, маски, swatches для PTS/popular.
+- `public/panamera_google_assistant_assets/` — официальные PTS renders, base-рендеры, маски, swatches для PTS/popular.
 - `.github/workflows/pages.yml` — авто-деплой папки `public/` на GitHub Pages при push в `main`.
 - `firebase.json`, `.firebaserc.example`, `deploy_after_login.sh` — опциональный деплой на Firebase Hosting.
 

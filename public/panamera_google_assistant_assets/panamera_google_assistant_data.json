@@ -747,2796 +747,1260 @@
       "id": "pts-yachting-blue-metallic",
       "code": "LSE_M5S_LACK_YACHTINGBLAUMETALLIC",
       "name": "Yachting Blue Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#464f62",
       "swatch": "panamera_google_assistant_assets/swatches/pts-yachting-blue-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-yachting-blue-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Yachting Blue Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-yachting-blue-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Yachting Blue Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-yachting-blue-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Yachting Blue Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-yachting-blue-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Yachting Blue Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-yachting-blue-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Yachting Blue Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-yachting-blue-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Yachting Blue Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-yachting-blue-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M5S_LACK_YACHTINGBLAUMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Yachting Blue Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-fountain-blue-metallic",
       "code": "LSE_5FK_LACK_FOUNTAINBLUEMETALLIC",
       "name": "Fountain Blue Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#a5b3c3",
       "swatch": "panamera_google_assistant_assets/swatches/pts-fountain-blue-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-fountain-blue-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Fountain Blue Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-fountain-blue-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Fountain Blue Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-fountain-blue-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Fountain Blue Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-fountain-blue-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Fountain Blue Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-fountain-blue-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Fountain Blue Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-fountain-blue-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Fountain Blue Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-fountain-blue-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_5FK_LACK_FOUNTAINBLUEMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Fountain Blue Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-gulf-blue",
       "code": "LSE_328_LACK_HELLBLAU-MODERNE-AUSFUEHRUNG",
       "name": "Gulf Blue",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#84aec8",
       "swatch": "panamera_google_assistant_assets/swatches/pts-gulf-blue.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gulf-blue/front-left.jpg",
-          "source": "Generated preview from official Porsche Provence render and body mask",
-          "alt": "Preview render of Panamera 4 in Gulf Blue — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gulf-blue/side.jpg",
-          "source": "Generated preview from official Porsche Provence render and body mask",
-          "alt": "Preview render of Panamera 4 in Gulf Blue — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gulf-blue/rear-left.jpg",
-          "source": "Generated preview from official Porsche Provence render and body mask",
-          "alt": "Preview render of Panamera 4 in Gulf Blue — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gulf-blue/top.jpg",
-          "source": "Generated preview from official Porsche Provence render and body mask",
-          "alt": "Preview render of Panamera 4 in Gulf Blue — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gulf-blue/front.jpg",
-          "source": "Generated preview from official Porsche Provence render and body mask",
-          "alt": "Preview render of Panamera 4 in Gulf Blue — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gulf-blue/rear.jpg",
-          "source": "Generated preview from official Porsche Provence render and body mask",
-          "alt": "Preview render of Panamera 4 in Gulf Blue — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-gulf-blue/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_328_LACK_HELLBLAU-MODERNE-AUSFUEHRUNG_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Gulf Blue"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-miami-blue",
       "code": "LSE_M5C_LACK_MIAMIBLAU",
       "name": "Miami Blue",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#0d7a97",
       "swatch": "panamera_google_assistant_assets/swatches/pts-miami-blue.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-miami-blue/front-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Miami Blue — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-miami-blue/side.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Miami Blue — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-miami-blue/rear-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Miami Blue — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-miami-blue/top.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Miami Blue — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-miami-blue/front.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Miami Blue — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-miami-blue/rear.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Miami Blue — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-miami-blue/side.png",
+          "source": "https://media.porsche.com/20250923_renderings/LSE_M5C_LACK_MIAMIBLAU_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Miami Blue"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-riviera-blue",
       "code": "LSE_39E_LACK_RIVIERABLAU",
       "name": "Riviera Blue",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#0d81c0",
       "swatch": "panamera_google_assistant_assets/swatches/pts-riviera-blue.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-riviera-blue/front-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Riviera Blue — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-riviera-blue/side.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Riviera Blue — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-riviera-blue/rear-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Riviera Blue — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-riviera-blue/top.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Riviera Blue — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-riviera-blue/front.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Riviera Blue — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-riviera-blue/rear.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Riviera Blue — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-riviera-blue/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_39E_LACK_RIVIERABLAU_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Riviera Blue"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-mexico-blue",
       "code": "LSE_336_LACK_MEXICOBLAU",
       "name": "Mexico Blue",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#0d73ac",
       "swatch": "panamera_google_assistant_assets/swatches/pts-mexico-blue.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mexico-blue/front-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Mexico Blue — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mexico-blue/side.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Mexico Blue — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mexico-blue/rear-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Mexico Blue — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mexico-blue/top.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Mexico Blue — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mexico-blue/front.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Mexico Blue — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mexico-blue/rear.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Mexico Blue — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-mexico-blue/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_336_LACK_MEXICOBLAU_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Mexico Blue"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-voodoo-blue",
       "code": "LSE_Z12_LACK_VOODOOBLUE_5VL",
       "name": "Voodoo Blue",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#0c519d",
       "swatch": "panamera_google_assistant_assets/swatches/pts-voodoo-blue.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-voodoo-blue/front-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Voodoo Blue — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-voodoo-blue/side.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Voodoo Blue — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-voodoo-blue/rear-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Voodoo Blue — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-voodoo-blue/top.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Voodoo Blue — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-voodoo-blue/front.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Voodoo Blue — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-voodoo-blue/rear.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Voodoo Blue — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-voodoo-blue/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_Z12_LACK_VOODOOBLUE_5VL_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Voodoo Blue"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-maritime-blue",
       "code": "LSE_38B_LACK_MARITIMBLAU_5MB",
       "name": "Maritime Blue",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#304289",
       "swatch": "panamera_google_assistant_assets/swatches/pts-maritime-blue.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-maritime-blue/front-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Maritime Blue — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-maritime-blue/side.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Maritime Blue — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-maritime-blue/rear-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Maritime Blue — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-maritime-blue/top.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Maritime Blue — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-maritime-blue/front.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Maritime Blue — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-maritime-blue/rear.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Maritime Blue — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-maritime-blue/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_38B_LACK_MARITIMBLAU_5MB_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Maritime Blue"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-aetna-blue",
       "code": "LSE_Y31_LACK_AETNABLUE",
       "name": "Aetna Blue",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#475d6e",
       "swatch": "panamera_google_assistant_assets/swatches/pts-aetna-blue.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-aetna-blue/front-left.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Aetna Blue — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-aetna-blue/side.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Aetna Blue — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-aetna-blue/rear-left.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Aetna Blue — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-aetna-blue/top.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Aetna Blue — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-aetna-blue/front.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Aetna Blue — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-aetna-blue/rear.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Aetna Blue — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-aetna-blue/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_Y31_LACK_AETNABLUE_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Aetna Blue"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-944-cobalt-blue-metallic",
       "code": "LSE_3C8_LACK_COBALTBLAUMETALLIC",
       "name": "944 Cobalt Blue Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#364e84",
       "swatch": "panamera_google_assistant_assets/swatches/pts-944-cobalt-blue-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-944-cobalt-blue-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in 944 Cobalt Blue Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-944-cobalt-blue-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in 944 Cobalt Blue Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-944-cobalt-blue-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in 944 Cobalt Blue Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-944-cobalt-blue-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in 944 Cobalt Blue Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-944-cobalt-blue-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in 944 Cobalt Blue Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-944-cobalt-blue-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in 944 Cobalt Blue Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-944-cobalt-blue-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_3C8_LACK_COBALTBLAUMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in 944 Cobalt Blue Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-gulf-orange",
       "code": "LSE_2G0_LACK_GULFORANGE",
       "name": "Gulf Orange",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#de531e",
       "swatch": "panamera_google_assistant_assets/swatches/pts-gulf-orange.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gulf-orange/front-left.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Gulf Orange — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gulf-orange/side.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Gulf Orange — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gulf-orange/rear-left.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Gulf Orange — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gulf-orange/top.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Gulf Orange — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gulf-orange/front.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Gulf Orange — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gulf-orange/rear.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Gulf Orange — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-gulf-orange/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_2G0_Lack_gulforange_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Gulf Orange"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-viper-green",
       "code": "LSE_225_LACK_VIPERGRUEN",
       "name": "Viper Green",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#0c8336",
       "swatch": "panamera_google_assistant_assets/swatches/pts-viper-green.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-viper-green/front-left.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Viper Green — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-viper-green/side.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Viper Green — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-viper-green/rear-left.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Viper Green — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-viper-green/top.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Viper Green — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-viper-green/front.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Viper Green — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-viper-green/rear.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Viper Green — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-viper-green/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_225_LACK_VIPERGRUEN_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Viper Green"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-brewster-green",
       "code": "LSE_22B_LACK_BREWSTERGREEN",
       "name": "Brewster Green",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#1b241f",
       "swatch": "panamera_google_assistant_assets/swatches/pts-brewster-green.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-brewster-green/front-left.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Brewster Green — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-brewster-green/side.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Brewster Green — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-brewster-green/rear-left.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Brewster Green — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-brewster-green/top.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Brewster Green — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-brewster-green/front.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Brewster Green — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-brewster-green/rear.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Brewster Green — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-brewster-green/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_22B_LACK_BREWSTERGREEN_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Brewster Green"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-british-racing-green",
       "code": "LSE_21D_LACK_BRITISH_RACINGGREEN_GB0",
       "name": "British Racing Green",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#1c3426",
       "swatch": "panamera_google_assistant_assets/swatches/pts-british-racing-green.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-british-racing-green/front-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in British Racing Green — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-british-racing-green/side.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in British Racing Green — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-british-racing-green/rear-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in British Racing Green — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-british-racing-green/top.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in British Racing Green — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-british-racing-green/front.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in British Racing Green — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-british-racing-green/rear.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in British Racing Green — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-british-racing-green/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_21D_LACK_BRITISH_RACINGGREEN_GB0_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in British Racing Green"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-speed-yellow",
       "code": "LSE_12H_LACK_SPEEDGELB",
       "name": "Speed Yellow",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#e4a80e",
       "swatch": "panamera_google_assistant_assets/swatches/pts-speed-yellow.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-speed-yellow/front-left.jpg",
-          "source": "Generated preview from official Porsche Madeira Gold Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Speed Yellow — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-speed-yellow/side.jpg",
-          "source": "Generated preview from official Porsche Madeira Gold Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Speed Yellow — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-speed-yellow/rear-left.jpg",
-          "source": "Generated preview from official Porsche Madeira Gold Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Speed Yellow — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-speed-yellow/top.jpg",
-          "source": "Generated preview from official Porsche Madeira Gold Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Speed Yellow — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-speed-yellow/front.jpg",
-          "source": "Generated preview from official Porsche Madeira Gold Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Speed Yellow — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-speed-yellow/rear.jpg",
-          "source": "Generated preview from official Porsche Madeira Gold Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Speed Yellow — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-speed-yellow/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_12H_LACK_SPEEDGELB_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Speed Yellow"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-lava-orange",
       "code": "LSE_M2A_LACK_LAVAORANGE",
       "name": "Lava Orange",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#c52c15",
       "swatch": "panamera_google_assistant_assets/swatches/pts-lava-orange.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-lava-orange/front-left.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Lava Orange — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-lava-orange/side.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Lava Orange — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-lava-orange/rear-left.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Lava Orange — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-lava-orange/top.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Lava Orange — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-lava-orange/front.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Lava Orange — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-lava-orange/rear.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Lava Orange — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-lava-orange/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M2A_LACK_LAVAORANGE_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Lava Orange"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-guards-red-indischrot",
       "code": "LSE_84A_LACK_INDISCHROT",
       "name": "Guards Red / Indischrot",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#ae0d1b",
       "swatch": "panamera_google_assistant_assets/swatches/pts-guards-red-indischrot.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-guards-red-indischrot/front-left.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Guards Red / Indischrot — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-guards-red-indischrot/side.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Guards Red / Indischrot — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-guards-red-indischrot/rear-left.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Guards Red / Indischrot — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-guards-red-indischrot/top.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Guards Red / Indischrot — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-guards-red-indischrot/front.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Guards Red / Indischrot — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-guards-red-indischrot/rear.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Guards Red / Indischrot — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-guards-red-indischrot/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_84A_LACK_INDISCHROT_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Guards Red / Indischrot"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-viola-metallic",
       "code": "LSE_3AE_LACK_VIOLAMETALLIC_4VN",
       "name": "Viola Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#261e34",
       "swatch": "panamera_google_assistant_assets/swatches/pts-viola-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-viola-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Viola Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-viola-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Viola Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-viola-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Viola Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-viola-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Viola Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-viola-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Viola Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-viola-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Viola Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-viola-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_3AE_LACK_VIOLAMETALLIC_4VN_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Viola Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-ultraviolet",
       "code": "LSE_M4A_LACK_ULTRAVIOLETT_UNI",
       "name": "Ultraviolet",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#322749",
       "swatch": "panamera_google_assistant_assets/swatches/pts-ultraviolet.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-ultraviolet/front-left.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Ultraviolet — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-ultraviolet/side.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Ultraviolet — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-ultraviolet/rear-left.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Ultraviolet — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-ultraviolet/top.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Ultraviolet — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-ultraviolet/front.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Ultraviolet — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-ultraviolet/rear.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Ultraviolet — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-ultraviolet/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M4A_LACK_ULTRAVIOLETT_UNI_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Ultraviolet"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-gt-silver-metallic",
       "code": "LSE_M7Z_LACK_GT-SILBERMETALLIC",
       "name": "GT Silver Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": true,
       "hex": "#bfbfc1",
       "swatch": "panamera_google_assistant_assets/swatches/pts-gt-silver-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gt-silver-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in GT Silver Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gt-silver-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in GT Silver Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gt-silver-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in GT Silver Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gt-silver-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in GT Silver Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gt-silver-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in GT Silver Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-gt-silver-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in GT Silver Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-gt-silver-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M7Z_LACK_GT-SILBERMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in GT Silver Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-absolutred",
       "code": "LSE_Y3F_LACK_ABSOLUTROT",
       "name": "Absolutred",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#c30d10",
       "swatch": "panamera_google_assistant_assets/swatches/pts-absolutred.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-absolutred/front-left.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Absolutred — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-absolutred/side.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Absolutred — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-absolutred/rear-left.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Absolutred — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-absolutred/top.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Absolutred — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-absolutred/front.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Absolutred — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-absolutred/rear.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Absolutred — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-absolutred/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_Y3F_LACK_ABSOLUTROT_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Absolutred"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-agate-grey-metallic",
       "code": "LSE_M7S_LACK_ACHATGRAUMETALLIC",
       "name": "Agate Grey Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#585856",
       "swatch": "panamera_google_assistant_assets/swatches/pts-agate-grey-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-agate-grey-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Agate Grey Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-agate-grey-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Agate Grey Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-agate-grey-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Agate Grey Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-agate-grey-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Agate Grey Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-agate-grey-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Agate Grey Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-agate-grey-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Agate Grey Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-agate-grey-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M7S_LACK_ACHATGRAUMETALLIC_METALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Agate Grey Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-amethyst-metallic",
       "code": "LSE_M4Z_LACK_AMETHYSTMETALLIC",
       "name": "Amethyst Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#362133",
       "swatch": "panamera_google_assistant_assets/swatches/pts-amethyst-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-amethyst-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Amethyst Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-amethyst-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Amethyst Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-amethyst-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Amethyst Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-amethyst-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Amethyst Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-amethyst-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Amethyst Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-amethyst-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Amethyst Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-amethyst-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M4Z_LACK_AMETHYSTMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Amethyst Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-anthrazitbrown-metallic",
       "code": "LSE_M8S_LACK_ANTHRAZITBRAUNMETALLIC",
       "name": "Anthrazitbrown Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#504a48",
       "swatch": "panamera_google_assistant_assets/swatches/pts-anthrazitbrown-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-anthrazitbrown-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Anthrazitbrown Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-anthrazitbrown-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Anthrazitbrown Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-anthrazitbrown-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Anthrazitbrown Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-anthrazitbrown-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Anthrazitbrown Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-anthrazitbrown-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Anthrazitbrown Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-anthrazitbrown-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Anthrazitbrown Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-anthrazitbrown-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M8S_LACK_ANTHRAZITBRAUNMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Anthrazitbrown Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-arenared-metallic",
       "code": "LSE_84S_LACK_ARENAROT",
       "name": "Arenared Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#61172c",
       "swatch": "panamera_google_assistant_assets/swatches/pts-arenared-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-arenared-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Arenared Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-arenared-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Arenared Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-arenared-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Arenared Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-arenared-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Arenared Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-arenared-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Arenared Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-arenared-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Arenared Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-arenared-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_84S_LACK_ARENAROT_METALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Arenared Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-auratiumgreen",
       "code": "LSE_210_LACK_AURATIUMGRUEN_6AU",
       "name": "Auratiumgreen",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#45644a",
       "swatch": "panamera_google_assistant_assets/swatches/pts-auratiumgreen.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-auratiumgreen/front-left.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Auratiumgreen — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-auratiumgreen/side.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Auratiumgreen — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-auratiumgreen/rear-left.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Auratiumgreen — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-auratiumgreen/top.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Auratiumgreen — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-auratiumgreen/front.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Auratiumgreen — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-auratiumgreen/rear.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Auratiumgreen — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-auratiumgreen/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_210_LACK_AURATIUMGRUEN_6AU_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Auratiumgreen"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-barnato-green",
       "code": "LSE_K6A_LACK_BARNATOGREEN",
       "name": "Barnato Green",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#192624",
       "swatch": "panamera_google_assistant_assets/swatches/pts-barnato-green.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-barnato-green/front-left.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Barnato Green — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-barnato-green/side.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Barnato Green — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-barnato-green/rear-left.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Barnato Green — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-barnato-green/top.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Barnato Green — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-barnato-green/front.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Barnato Green — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-barnato-green/rear.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Barnato Green — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-barnato-green/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_K6A_LACK_BARNATOGREEN_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Barnato Green"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-basaltblack-metallic",
       "code": "LSE_C9Z_LACK_BASALTSCHWARZMETALLIC",
       "name": "Basaltblack Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#1f1e26",
       "swatch": "panamera_google_assistant_assets/swatches/pts-basaltblack-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-basaltblack-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Basaltblack Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-basaltblack-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Basaltblack Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-basaltblack-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Basaltblack Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-basaltblack-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Basaltblack Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-basaltblack-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Basaltblack Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-basaltblack-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Basaltblack Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-basaltblack-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_C9Z_LACK_BASALTSCHWARZMETALLIC_2304_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Basaltblack Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-carbon-grey-metallic",
       "code": "LSE_M9Z_LACK_CARBONGRAUMETALLIC",
       "name": "Carbon Grey Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#3a3838",
       "swatch": "panamera_google_assistant_assets/swatches/pts-carbon-grey-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-carbon-grey-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Carbon Grey Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-carbon-grey-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Carbon Grey Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-carbon-grey-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Carbon Grey Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-carbon-grey-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Carbon Grey Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-carbon-grey-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Carbon Grey Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-carbon-grey-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Carbon Grey Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-carbon-grey-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M9Z_LACK_CARBONGRAUMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Carbon Grey Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-dunkel-blue-metallic",
       "code": "LSE_M5X_LACK_DUNKELBLAUMETALLIC",
       "name": "Dunkel Blue Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#202b3e",
       "swatch": "panamera_google_assistant_assets/swatches/pts-dunkel-blue-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-dunkel-blue-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Dunkel Blue Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-dunkel-blue-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Dunkel Blue Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-dunkel-blue-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Dunkel Blue Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-dunkel-blue-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Dunkel Blue Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-dunkel-blue-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Dunkel Blue Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-dunkel-blue-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Dunkel Blue Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-dunkel-blue-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M5X_LACK_DUNKELBLAUMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Dunkel Blue Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-dunkel-olive-metallic",
       "code": "LSE_M6X_LACK_DUNKELOLIVEMETALLIC",
       "name": "Dunkel Olive Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#1c1c16",
       "swatch": "panamera_google_assistant_assets/swatches/pts-dunkel-olive-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-dunkel-olive-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Dunkel Olive Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-dunkel-olive-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Dunkel Olive Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-dunkel-olive-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Dunkel Olive Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-dunkel-olive-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Dunkel Olive Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-dunkel-olive-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Dunkel Olive Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-dunkel-olive-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Jet Black Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Dunkel Olive Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-dunkel-olive-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M6X_LACK_DUNKELOLIVEMETALLIC_METALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Dunkel Olive Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-emerald-green-metallic",
       "code": "LSE_2G6_LACK_SMARAGDGRÜNMETALLIC",
       "name": "Emerald Green Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#1a5749",
       "swatch": "panamera_google_assistant_assets/swatches/pts-emerald-green-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-emerald-green-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Emerald Green Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-emerald-green-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Emerald Green Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-emerald-green-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Emerald Green Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-emerald-green-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Emerald Green Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-emerald-green-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Emerald Green Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-emerald-green-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Emerald Green Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-emerald-green-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_2G6_LACK_SMARAGDGR_NMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Emerald Green Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-fjordgreen",
       "code": "LSE_R705_LACK_FJORDGREEN",
       "name": "Fjordgreen",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#0d2e35",
       "swatch": "panamera_google_assistant_assets/swatches/pts-fjordgreen.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-fjordgreen/front-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Fjordgreen — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-fjordgreen/side.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Fjordgreen — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-fjordgreen/rear-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Fjordgreen — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-fjordgreen/top.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Fjordgreen — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-fjordgreen/front.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Fjordgreen — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-fjordgreen/rear.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Fjordgreen — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-fjordgreen/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_R705_LACK_FJORDGREEN_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Fjordgreen"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-goldbronze-metallic",
       "code": "LSE_Z52_LACK_GOLDBRONCEMETALLIC",
       "name": "Goldbronze Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#b2a188",
       "swatch": "panamera_google_assistant_assets/swatches/pts-goldbronze-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-goldbronze-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Madeira Gold Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Goldbronze Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-goldbronze-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Madeira Gold Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Goldbronze Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-goldbronze-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Madeira Gold Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Goldbronze Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-goldbronze-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Madeira Gold Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Goldbronze Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-goldbronze-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Madeira Gold Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Goldbronze Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-goldbronze-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Madeira Gold Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Goldbronze Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-goldbronze-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_Z52_LACK_GOLDBRONCEMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Goldbronze Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-graphite-blue-metallic",
       "code": "LSE_M5G_LACK_GRAPHITBLAUMETALLIC",
       "name": "Graphite Blue Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#434b53",
       "swatch": "panamera_google_assistant_assets/swatches/pts-graphite-blue-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-graphite-blue-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Graphite Blue Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-graphite-blue-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Graphite Blue Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-graphite-blue-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Graphite Blue Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-graphite-blue-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Graphite Blue Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-graphite-blue-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Graphite Blue Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-graphite-blue-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Graphite Blue Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-graphite-blue-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M5G_LACK_GRAPHITBLAUMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Graphite Blue Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-grey-black",
       "code": "LSE_7GS_LACK_GRAUSCHWARZ",
       "name": "Grey Black",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#353537",
       "swatch": "panamera_google_assistant_assets/swatches/pts-grey-black.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grey-black/front-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grey Black — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grey-black/side.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grey Black — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grey-black/rear-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grey Black — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grey-black/top.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grey Black — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grey-black/front.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grey Black — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grey-black/rear.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grey Black — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-grey-black/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_7GS_LACK_GRAUSCHWARZ_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Grey Black"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-grigio-campovolo",
       "code": "LSE_Y99_LACK_GRIGIOCAMPOVOLO",
       "name": "Grigio Campovolo",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#9ba0a0",
       "swatch": "panamera_google_assistant_assets/swatches/pts-grigio-campovolo.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grigio-campovolo/front-left.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grigio Campovolo — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grigio-campovolo/side.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grigio Campovolo — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grigio-campovolo/rear-left.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grigio Campovolo — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grigio-campovolo/top.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grigio Campovolo — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grigio-campovolo/front.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grigio Campovolo — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grigio-campovolo/rear.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grigio Campovolo — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-grigio-campovolo/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_Y99_LACK_GRIGIOCAMPOVOLO_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Grigio Campovolo"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-grigio-telesto-metallic",
       "code": "LSE_Z69_LACK_GRIGIOTELESTOMETALLIC_7GG",
       "name": "Grigio Telesto Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#45484c",
       "swatch": "panamera_google_assistant_assets/swatches/pts-grigio-telesto-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grigio-telesto-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grigio Telesto Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grigio-telesto-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grigio Telesto Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grigio-telesto-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grigio Telesto Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grigio-telesto-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grigio Telesto Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grigio-telesto-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grigio Telesto Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-grigio-telesto-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Grigio Telesto Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-grigio-telesto-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_Z69_LACK_GRIGIOTELESTOMETALLIC_7GG_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Grigio Telesto Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-hell-oxford-grey",
       "code": "LSE_Y62_LACK_HELLOXFORDGRAU",
       "name": "Hell Oxford Grey",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#acafaf",
       "swatch": "panamera_google_assistant_assets/swatches/pts-hell-oxford-grey.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-hell-oxford-grey/front-left.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Hell Oxford Grey — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-hell-oxford-grey/side.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Hell Oxford Grey — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-hell-oxford-grey/rear-left.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Hell Oxford Grey — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-hell-oxford-grey/top.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Hell Oxford Grey — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-hell-oxford-grey/front.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Hell Oxford Grey — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-hell-oxford-grey/rear.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Hell Oxford Grey — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-hell-oxford-grey/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_Y62_LACK_HELLOXFORDGRAU_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Hell Oxford Grey"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-irish-green",
       "code": "LSE_Y79_LACK_IRISHGREEN",
       "name": "Irish Green",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#1b3a27",
       "swatch": "panamera_google_assistant_assets/swatches/pts-irish-green.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-irish-green/front-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Irish Green — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-irish-green/side.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Irish Green — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-irish-green/rear-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Irish Green — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-irish-green/top.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Irish Green — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-irish-green/front.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Irish Green — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-irish-green/rear.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Irish Green — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-irish-green/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_Y79_LACK_IRISHGREEN_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Irish Green"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-jet-green-metallic",
       "code": "LSE_Z6H_LACK_JETGRUENMETALLIC",
       "name": "Jet Green Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#183a34",
       "swatch": "panamera_google_assistant_assets/swatches/pts-jet-green-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-jet-green-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Jet Green Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-jet-green-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Jet Green Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-jet-green-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Jet Green Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-jet-green-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Jet Green Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-jet-green-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Jet Green Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-jet-green-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Jet Green Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-jet-green-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_Z6H_LACK_JETGRUENMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Jet Green Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-lago-green-metallic",
       "code": "LSE_M6W_LACK_LAGOGRUENMETALLIC",
       "name": "Lago Green Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#293d44",
       "swatch": "panamera_google_assistant_assets/swatches/pts-lago-green-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-lago-green-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Lago Green Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-lago-green-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Lago Green Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-lago-green-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Lago Green Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-lago-green-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Lago Green Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-lago-green-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Lago Green Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-lago-green-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Lago Green Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-lago-green-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M6W_LACK_LAGOGRUENMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Lago Green Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-macadamia-metallic",
       "code": "LSE_M8W_LACK_MACADAMIAMETALLIC",
       "name": "Macadamia Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#443731",
       "swatch": "panamera_google_assistant_assets/swatches/pts-macadamia-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-macadamia-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Macadamia Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-macadamia-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Macadamia Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-macadamia-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Macadamia Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-macadamia-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Macadamia Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-macadamia-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Macadamia Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-macadamia-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Macadamia Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-macadamia-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M8W_LACK_MACADAMIAMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Macadamia Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-mahagoni-metallic",
       "code": "LSE_M8Y_LACK_MAHAGONIMETALLIC",
       "name": "Mahagoni Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#2f2022",
       "swatch": "panamera_google_assistant_assets/swatches/pts-mahagoni-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mahagoni-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Mahagoni Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mahagoni-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Mahagoni Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mahagoni-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Mahagoni Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mahagoni-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Mahagoni Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mahagoni-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Mahagoni Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mahagoni-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Mahagoni Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-mahagoni-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M8Y_LACK_MAHAGONIMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Mahagoni Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-malachite-green-metallic",
       "code": "LSE_2B5_LACK_MALACHITGRÜNMETALLIC",
       "name": "Malachite Green Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#596863",
       "swatch": "panamera_google_assistant_assets/swatches/pts-malachite-green-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-malachite-green-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Malachite Green Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-malachite-green-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Malachite Green Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-malachite-green-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Malachite Green Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-malachite-green-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Malachite Green Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-malachite-green-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Malachite Green Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-malachite-green-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Malachite Green Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-malachite-green-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_2B5_LACK_MALACHITGR_NMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Malachite Green Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-meteor-grey-metallic",
       "code": "LSE_M7W_LACK_METEORGRAUMETALLIC",
       "name": "Meteor Grey Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#757576",
       "swatch": "panamera_google_assistant_assets/swatches/pts-meteor-grey-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-meteor-grey-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Meteor Grey Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-meteor-grey-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Meteor Grey Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-meteor-grey-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Meteor Grey Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-meteor-grey-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Meteor Grey Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-meteor-grey-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Meteor Grey Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-meteor-grey-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Meteor Grey Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-meteor-grey-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M7W_LACK_METEORGRAUMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Meteor Grey Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-mode-grey",
       "code": "LSE_61H_LACK_MODEGRAU_7MG",
       "name": "Mode Grey",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#8a8b88",
       "swatch": "panamera_google_assistant_assets/swatches/pts-mode-grey.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mode-grey/front-left.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Mode Grey — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mode-grey/side.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Mode Grey — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mode-grey/rear-left.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Mode Grey — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mode-grey/top.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Mode Grey — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mode-grey/front.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Mode Grey — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-mode-grey/rear.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Mode Grey — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-mode-grey/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_61H_LACK_MODEGRAU_7MG_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Mode Grey"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-monsun-grey-metallic",
       "code": "LSE_X7R_LACK_MONSUNGRAUMETALLIC",
       "name": "Monsun Grey Metallic",
-      "category": "PTS render",
+      "category": "PTS AI reference",
       "kind": "pts",
       "featured": false,
       "hex": "#666b6e",
       "swatch": "panamera_google_assistant_assets/swatches/pts-monsun-grey-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-monsun-grey-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Monsun Grey Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-monsun-grey-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Monsun Grey Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-monsun-grey-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Monsun Grey Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-monsun-grey-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Monsun Grey Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-monsun-grey-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Monsun Grey Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-monsun-grey-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Monsun Grey Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/ai-reference/pts-monsun-grey-metallic/side.jpg",
+          "source": "AI reference side preview based on Porsche Monsun Grey Metallic PTS color data; Porsche media currently provides Cayenne/material reference but no Panamera side render.",
+          "alt": "AI reference side preview of Panamera in Monsun Grey Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-moonlight-blue-metallic",
       "code": "LSE_C5M_LACK_MOONLIGHTBLUEMETALLIC",
       "name": "Moonlight Blue Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#131c2a",
       "swatch": "panamera_google_assistant_assets/swatches/pts-moonlight-blue-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-moonlight-blue-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Moonlight Blue Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-moonlight-blue-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Moonlight Blue Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-moonlight-blue-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Moonlight Blue Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-moonlight-blue-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Moonlight Blue Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-moonlight-blue-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Moonlight Blue Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-moonlight-blue-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Gentian Blue Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Moonlight Blue Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-moonlight-blue-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_C5M_LACK_MOONLIGHTBLUEMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Moonlight Blue Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-nardo-grey",
       "code": "LSE_Y7C_LACK_NARDOGRAU",
       "name": "Nardo Grey",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#606263",
       "swatch": "panamera_google_assistant_assets/swatches/pts-nardo-grey.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-nardo-grey/front-left.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Nardo Grey — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-nardo-grey/side.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Nardo Grey — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-nardo-grey/rear-left.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Nardo Grey — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-nardo-grey/top.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Nardo Grey — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-nardo-grey/front.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Nardo Grey — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-nardo-grey/rear.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Nardo Grey — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-nardo-grey/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_Y7C_LACK_NARDOGRAU_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Nardo Grey"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-oak-green-metallic",
       "code": "LSE_22L_LACK_OAKGRUEN_60K",
       "name": "Oak Green Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#3e473c",
       "swatch": "panamera_google_assistant_assets/swatches/pts-oak-green-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-oak-green-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Oak Green Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-oak-green-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Oak Green Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-oak-green-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Oak Green Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-oak-green-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Oak Green Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-oak-green-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Oak Green Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-oak-green-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Oak Green Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-oak-green-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_22L_LACK_OAKGRUEN_60K_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Oak Green Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-olive-green",
       "code": "LSE_274_LACK_OLIVEGRUEN_60G",
       "name": "Olive Green",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#53653a",
       "swatch": "panamera_google_assistant_assets/swatches/pts-olive-green.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-olive-green/front-left.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Olive Green — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-olive-green/side.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Olive Green — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-olive-green/rear-left.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Olive Green — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-olive-green/top.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Olive Green — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-olive-green/front.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Olive Green — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-olive-green/rear.jpg",
-          "source": "Generated preview from official Porsche Aventurine Green Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Olive Green — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-olive-green/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_274_LACK_OLIVEGRUEN_60G_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Olive Green"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-parliament-grey-metallic",
       "code": "LSE_W65_LACK_WESTMINSTERGREY",
       "name": "Parliament Grey Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#67676e",
       "swatch": "panamera_google_assistant_assets/swatches/pts-parliament-grey-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-parliament-grey-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Parliament Grey Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-parliament-grey-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Parliament Grey Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-parliament-grey-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Parliament Grey Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-parliament-grey-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Parliament Grey Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-parliament-grey-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Parliament Grey Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-parliament-grey-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Slate Grey Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Parliament Grey Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-parliament-grey-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_W65_LACK_WESTMINSTERGREY_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Parliament Grey Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-porsche-racing-green-metallic",
       "code": "LSE_22G_LACK_RACINGGREENMETALLIC",
       "name": "Porsche Racing Green Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#223c38",
       "swatch": "panamera_google_assistant_assets/swatches/pts-porsche-racing-green-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-porsche-racing-green-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Porsche Racing Green Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-porsche-racing-green-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Porsche Racing Green Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-porsche-racing-green-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Porsche Racing Green Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-porsche-racing-green-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Porsche Racing Green Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-porsche-racing-green-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Porsche Racing Green Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-porsche-racing-green-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Oak Green Metallic Neo render and body mask",
-          "alt": "Preview render of Panamera 4 in Porsche Racing Green Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-porsche-racing-green-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_22G_LACK_RACINGGREENMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Porsche Racing Green Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-pure-white",
       "code": "LSE_C9A_LACK_PUREWHITE",
       "name": "Pure White",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#dee3df",
       "swatch": "panamera_google_assistant_assets/swatches/pts-pure-white.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-pure-white/front-left.jpg",
-          "source": "Generated preview from official Porsche Carrara White Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Pure White — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-pure-white/side.jpg",
-          "source": "Generated preview from official Porsche Carrara White Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Pure White — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-pure-white/rear-left.jpg",
-          "source": "Generated preview from official Porsche Carrara White Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Pure White — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-pure-white/top.jpg",
-          "source": "Generated preview from official Porsche Carrara White Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Pure White — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-pure-white/front.jpg",
-          "source": "Generated preview from official Porsche Carrara White Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Pure White — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-pure-white/rear.jpg",
-          "source": "Generated preview from official Porsche Carrara White Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Pure White — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-pure-white/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_C9A_LACK_PUREWHITE_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Pure White"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-purpurit-metallic",
       "code": "LSE_M4W_LACK_PUPURITMETALLIC",
       "name": "Purpurit Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#322e44",
       "swatch": "panamera_google_assistant_assets/swatches/pts-purpurit-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-purpurit-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Purpurit Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-purpurit-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Purpurit Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-purpurit-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Purpurit Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-purpurit-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Purpurit Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-purpurit-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Purpurit Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-purpurit-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Purpurit Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-purpurit-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M4W_LACK_PUPURITMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Purpurit Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-racingred",
       "code": "LSE_Y81_LACK_ROSSOCORSA",
       "name": "Racingred",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#ac0d0d",
       "swatch": "panamera_google_assistant_assets/swatches/pts-racingred.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-racingred/front-left.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Racingred — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-racingred/side.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Racingred — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-racingred/rear-left.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Racingred — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-racingred/top.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Racingred — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-racingred/front.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Racingred — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-racingred/rear.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Racingred — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-racingred/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_Y81_LACK_ROSSOCORSA_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Racingred"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-sapphire-blue-metallic",
       "code": "LSE_M5J_LACK_SAPHIRBLAUMETALLIC",
       "name": "Sapphire Blue Metallic",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#1d5595",
       "swatch": "panamera_google_assistant_assets/swatches/pts-sapphire-blue-metallic.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-sapphire-blue-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Sapphire Blue Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-sapphire-blue-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Sapphire Blue Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-sapphire-blue-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Sapphire Blue Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-sapphire-blue-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Sapphire Blue Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-sapphire-blue-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Sapphire Blue Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-sapphire-blue-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Sapphire Blue Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-sapphire-blue-metallic/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_M5J_LACK_SAPHIRBLAUMETALLIC_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Sapphire Blue Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-schiefer-grey-6601",
       "code": "LSE_615_LACK_SCHIEFERGRAU",
       "name": "Schiefer Grey 6601",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#333433",
       "swatch": "panamera_google_assistant_assets/swatches/pts-schiefer-grey-6601.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-schiefer-grey-6601/front-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Schiefer Grey 6601 — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-schiefer-grey-6601/side.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Schiefer Grey 6601 — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-schiefer-grey-6601/rear-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Schiefer Grey 6601 — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-schiefer-grey-6601/top.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Schiefer Grey 6601 — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-schiefer-grey-6601/front.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Schiefer Grey 6601 — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-schiefer-grey-6601/rear.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Schiefer Grey 6601 — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-schiefer-grey-6601/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_615_LACK_SCHIEFERGRAU_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Schiefer Grey 6601"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "pts-schiefer-grey-7015",
       "code": "LSE_Y97_LACK_SCHIEFERGRAU_RAL7015",
       "name": "Schiefer Grey 7015",
-      "category": "PTS render",
+      "category": "PTS official",
       "kind": "pts",
       "featured": false,
       "hex": "#4f5156",
       "swatch": "panamera_google_assistant_assets/swatches/pts-schiefer-grey-7015.jpg",
       "porsche_url": "https://media.porsche.com/paint-to-sample/en/panamera",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-schiefer-grey-7015/front-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Schiefer Grey 7015 — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-schiefer-grey-7015/side.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Schiefer Grey 7015 — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-schiefer-grey-7015/rear-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Schiefer Grey 7015 — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-schiefer-grey-7015/top.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Schiefer Grey 7015 — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-schiefer-grey-7015/front.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Schiefer Grey 7015 — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/pts-schiefer-grey-7015/rear.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Schiefer Grey 7015 — Сзади"
+          "src": "panamera_google_assistant_assets/official-pts/pts-schiefer-grey-7015/side.png",
+          "source": "https://media.porsche.com/20250321/LSE_Y97_LACK_SCHIEFERGRAU_RAL7015_Panamera_Static_Bg_alpha.png",
+          "alt": "Official Porsche Paint to Sample Panamera render in Schiefer Grey 7015"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "popular-arctic-grey",
-      "code": "",
+      "code": "M7K",
       "name": "Arctic Grey",
-      "category": "Popular render",
+      "category": "AI reference",
       "kind": "popular",
       "featured": true,
       "hex": "#6c7377",
       "swatch": "panamera_google_assistant_assets/swatches/popular-arctic-grey.jpg",
       "porsche_url": "https://configurator.porsche.com/en-US/mode/model/YAABA1",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-arctic-grey/front-left.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Arctic Grey — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-arctic-grey/side.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Arctic Grey — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-arctic-grey/rear-left.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Arctic Grey — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-arctic-grey/top.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Arctic Grey — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-arctic-grey/front.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Arctic Grey — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-arctic-grey/rear.jpg",
-          "source": "Generated preview from official Porsche Chalk render and body mask",
-          "alt": "Preview render of Panamera 4 in Arctic Grey — Сзади"
+          "src": "panamera_google_assistant_assets/ai-reference/popular-arctic-grey/side.jpg",
+          "source": "AI reference side preview based on Porsche Arctic Grey / Arktikgrau color reference; no current official Panamera render found in checked Porsche configurator regions.",
+          "alt": "AI reference side preview of Panamera in Arctic Grey"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "popular-copper-ruby-metallic",
-      "code": "",
+      "code": "M8N",
       "name": "Copper Ruby Metallic",
-      "category": "Popular render",
+      "category": "AI reference",
       "kind": "popular",
       "featured": true,
       "hex": "#71352e",
       "swatch": "panamera_google_assistant_assets/swatches/popular-copper-ruby-metallic.jpg",
       "porsche_url": "https://configurator.porsche.com/en-US/mode/model/YAABA1",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-copper-ruby-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Copper Ruby Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-copper-ruby-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Copper Ruby Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-copper-ruby-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Copper Ruby Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-copper-ruby-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Copper Ruby Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-copper-ruby-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Copper Ruby Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-copper-ruby-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Carmine Red render and body mask",
-          "alt": "Preview render of Panamera 4 in Copper Ruby Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/ai-reference/popular-copper-ruby-metallic/side.jpg",
+          "source": "AI reference side preview based on Porsche Copper Ruby Metallic color reference; no current official Panamera render found in checked Porsche configurator regions.",
+          "alt": "AI reference side preview of Panamera in Copper Ruby Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "popular-crayon",
-      "code": "",
+      "code": "3H",
       "name": "Crayon",
-      "category": "Popular render",
+      "category": "Factory exact",
       "kind": "popular",
       "featured": true,
       "hex": "#b7b3aa",
       "swatch": "panamera_google_assistant_assets/swatches/popular-crayon.jpg",
-      "porsche_url": "https://configurator.porsche.com/en-US/mode/model/YAABA1",
+      "porsche_url": "https://configurator.porsche.com/en-US/mode/model/YAABA1?options=3H.AI.Z1S",
       "images": {
         "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-crayon/front-left.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Crayon — Передний 3/4"
+          "src": "panamera_official_assets/images/3H-chalk/front-left.jpg",
+          "source": "https://prs.porsche.com/iod/image/US/YAABA1/1/N4Igxg9gdgZglgcxALlAQynAtmgLnaAZxQG0BdAGnDSwFMAnNFUOAExRFoA9cBaAGwgB3XjHrQ+-WjFwgqEAA74izEADc09OBlnIQrWoQDWuRSAC+5qrShq44qHSi6W7PQHk0hOMXlKCUMSollT8iAAW+FBIqCBsHAAiAIIAmnIgisqBzCEgCuKsAK5gLnFuIClJSQBCSQCM6ZkBQaCQsIikIAAMALIALOkAzABiAKpDABJDAAoAckOjAOzpfQCiAGwrw5tUfaPV6QCsABwAakcAGhfp6wCSgzcA0gCcN7MAiumLSQAyX48PKiLC4AJi+KWO6We02WVGeAC1Vukkrd0gBxOpo9K3U5gqi3ADqgJAjySeJAPzRABUEgAlP5Ud4ggBS6XetNejNGkKoowuOxApwAwuT4XUAMogSjgCCFZz0ACeHFGkqoWAgBn4KVomhQIK6IMWlisIEItFwUQQLRAMAg9BwuhAACsFLQkFRcIxAgpNDZdDA0PwzZYgA?clientId=icc",
+          "alt": "Exterior view of Panamera 4 in Crayon showing the front and left side of the car"
         },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-crayon/side.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Crayon — Бок"
+          "src": "panamera_official_assets/images/3H-chalk/side.jpg",
+          "source": "https://prs.porsche.com/iod/image/US/YAABA1/1/N4Igxg9gdgZglgcxALlAQynAtmgLnaAZxQG0BdAGnDSwFMAnNFUOAExRFoA9cBaAGwgB3XoTa0BtGLhBUIAB3xFmIAG5p6cDDOQhWtQgGtcCkAF8zVWlFVx60OlB0t2ugPJoxxOYoJRiqBZU-IgAFvhQSKggbBwAIgCCAJqyIApK-sxBIPL2rACuYM4xriBJCQkAQgkAjKnpfgGgkLCIpCAADACyACypAMwAYgCqAwASAwAKAHIDwwDsqT0AogBsS4PrVD3DlakArAAcAGoHABpnqasAkv1XANIAnFfTAIqp8wkAMh-3d1TzM4AJg+SUOqUek0WVEeAC1lqkEtdUgBxGoo1LXY4gqjXADq-xA9wSOJAXxRABU4gAlH5UV5AgBSqVe1Oe9OG4KowzOWxAxwAwqTYTUAMogSjgCD5Jz0ACeHGG4qoWAg+n4SVoGhQQI6QPmFksIEItFwEQQTRAMAg9BwOhAACt5LQkFRcIx-PINNYdDA0PwTRYgA?clientId=icc",
+          "alt": "Exterior view of Panamera 4 in Crayon showing the left side of the car"
         },
         "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-crayon/rear-left.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Crayon — Задний 3/4"
+          "src": "panamera_official_assets/images/3H-chalk/rear-left.jpg",
+          "source": "https://prs.porsche.com/iod/image/US/YAABA1/1/N4Igxg9gdgZglgcxALlAQynAtmgLnaAZxQG0BdAGnDSwFMAnNFUOAExRFoA9cBaAGwgB3XvVpp6A2jFwgqEAA74izEADcJcDLOQhWtQgGtcikAF8zVWlDVx60OlB0t2ugPJpCcYvKUEoxKgWVPyIABb4UEioIGwcACIAggCaciCKygHMwSAK9qwArmDOsa4gyYmJAEKJAIxpGf6BoJCwiKQgAAwAsgAsaQDMAGIAqoMAEoMACgBygyMA7Gm9AKIAbMtDG1S9I1VpAKwAHABqhwAa52lrAJID1wDSAJzXMwCKaQuJADKfD-dUBbnABMn2SRzSTymSyoTwAWis0okbmkAOK1VFpG4nUFUG4AdQBIAeiVxIG+qIAKvEAEq-KhvYEAKTSbxpLwZIwhVBG522IBOAGEyXDagBlECUcAQApOegATw4IwlVCwEH0-GS4noKGBnWBCwslhAhFouEiCGaIBgEHoOB0IAAVgpaEgqLhGAEFBJrDoYGh+KaLEA?clientId=icc",
+          "alt": "Exterior view of Panamera 4 in Crayon showing the back and left side of the car"
         },
         "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-crayon/top.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Crayon — Сверху"
+          "src": "panamera_official_assets/images/3H-chalk/top.jpg",
+          "source": "https://prs.porsche.com/iod/image/US/YAABA1/1/N4Igxg9gdgZglgcxALlAQynAtmgLnaAZxQG0BdAGnDSwFMAnNFUOAExRFoA9cBaAC0T9e9Wmnq8ANrRi4QVCAAd8RZiABu4uBjnIQrWoQDWuJSAC+5qrSjq49aHSi6W7PQHk0hOMQXKCUMSollSSQvhQSKggbBwAIgCCAJryIEoqgcwhIIoOrACuYC4xbiBJCQkAQgkAjKnpAUGgkLCIpCAADACyACypAMwAYgCqAwASAwAKAHIDwwDsqT0AogBsS4PrVD3DlakArAAcAGoHABpnqasAkv1XANIAnFfTAIqp8wkAMh-3d1TzM4AJg+SUOqUek0WVEeAC1lqkEtdUgBxGoo1LXY4gqjXADq-xA9wSOJAXxRABU4gAlH5UV5AgBSqVe1Oe9OG4KowzOWxAxwAwqTYTUAMogSjgCD5Zz0ACeHGG4qoWAgBkkSTE9BQQI6QPmlisIEItFwEQQTRAMAg9BwuhAACtFLQkFRcIxAopxDZdDA0JITZYgA?clientId=icc",
+          "alt": "Exterior view of Panamera 4 in Crayon seen from above"
         },
         "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-crayon/front.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Crayon — Спереди"
+          "src": "panamera_official_assets/images/3H-chalk/front.jpg",
+          "source": "https://prs.porsche.com/iod/image/US/YAABA1/1/N4Igxg9gdgZglgcxALlAQynAtmgLnaAZxQG0BdAGnDSwFMAnNFUOAExRFoA9cBaAGwgB3XjHrRcIKhAAO+IsxAA3NPTgZJyEK1qEA1rlkgAvsaq0oSuOKh0omluy0B5NITjFpcglGKpTVPyIABb4UEioIGwcACIAggCaUiCy8r7MASAy4qwArmAOUU4gCXFxAEJxAIzJqT5+oJCwiKQgAAwAsgAsyQDMAGIAqn0AEn0ACgByfYMA7MldAKIAbAv9q1Rdg+XJAKwAHABqewAaJ8nLAJK9FwDSAJwXkwCKybNxADJvtzdUsycAJjeCX2yXu43mVHuAC1Fsk4pdkgBxKpI5KXQ5AqiXADqvxAtziWJAHyRABUYgAlL5UZ4AgBSyWelMetMGoKogxOGxAhwAwsToVUAMogSjgCC5ez0ACeHEGoqoWAgOn4CVoqhQALaANmpjMIEItFwYQQDRAMAg9BwmhAACsZLQkFRcIxfDJVBZNDA0PwjaYgA?clientId=icc",
+          "alt": "Exterior view of Panamera 4 in Crayon showing the front of the car"
         },
         "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-crayon/rear.jpg",
-          "source": "Generated preview from official Porsche Dolomite Silver Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Crayon — Сзади"
+          "src": "panamera_official_assets/images/3H-chalk/rear.jpg",
+          "source": "https://prs.porsche.com/iod/image/US/YAABA1/1/N4Igxg9gdgZglgcxALlAQynAtmgLnaAZxQG0BdAGnDSwFMAnNFUOAExRFoA9cBaAGwgB3XvVpp6IKhAAO+IsxAA3CXAy4OrWoQDWuWSAC+hqrShK49aHSgbUINhwDyaQnGLS5BKMVTGq-IgAFvhQSPaOyCAAIgCCAJpSILLyPsz+IDJWrACuYHYs7FHxsbEAQrEAjEkp3r6gkLCIpCAADACyACxJAMwAYgCqvQASvQAKAHK9AwDsSZ0AogBs830rVJ0DZUkArAAcAGq7ABrHSUsAkj3nANIAnOcTAIpJM7EAMq8311QzxwBMr3ieySdzGcyodwAWgskrELkkAOKVRFJC4HQFUC4AdR+IBusUxIHeiIAKtEAEqfKhPf4AKSSTwpDxpAxBVAGx3WIAOAGEiVDKgBlECUcAQHK2egATw4AxFVCwEC0-Hi4kkyH+rX+M2MJhAhFouFCCHqIBgEHoODsIAAVjJaEgqLhGD4ZBIzHYYGh+IbjEA?clientId=icc",
+          "alt": "Exterior view of Panamera 4 in Crayon showing the rear of the car"
         }
       }
     },
     {
       "id": "popular-montego-blue-metallic",
-      "code": "",
+      "code": "G5D",
       "name": "Montego Blue Metallic",
-      "category": "Popular render",
+      "category": "AI reference",
       "kind": "popular",
       "featured": true,
       "hex": "#1b4775",
       "swatch": "panamera_google_assistant_assets/swatches/popular-montego-blue-metallic.jpg",
       "porsche_url": "https://configurator.porsche.com/en-US/mode/model/YAABA1",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-montego-blue-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Montego Blue Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-montego-blue-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Montego Blue Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-montego-blue-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Montego Blue Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-montego-blue-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Montego Blue Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-montego-blue-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Montego Blue Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-montego-blue-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Lugano Blue render and body mask",
-          "alt": "Preview render of Panamera 4 in Montego Blue Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/ai-reference/popular-montego-blue-metallic/side.jpg",
+          "source": "AI reference side preview based on Porsche Montego Blue Metallic color reference; current live pre-config image was not available as a downloadable Panamera render.",
+          "alt": "AI reference side preview of Panamera in Montego Blue Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     },
     {
       "id": "popular-vanadium-grey-metallic",
-      "code": "",
+      "code": "1H / M7B",
       "name": "Vanadium Grey Metallic",
-      "category": "Popular render",
+      "category": "AI reference",
       "kind": "popular",
       "featured": true,
       "hex": "#4d5254",
       "swatch": "panamera_google_assistant_assets/swatches/popular-vanadium-grey-metallic.jpg",
       "porsche_url": "https://configurator.porsche.com/en-US/mode/model/YAABA1",
       "images": {
-        "front-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-vanadium-grey-metallic/front-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Vanadium Grey Metallic — Передний 3/4"
-        },
         "side": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-vanadium-grey-metallic/side.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Vanadium Grey Metallic — Бок"
-        },
-        "rear-left": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-vanadium-grey-metallic/rear-left.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Vanadium Grey Metallic — Задний 3/4"
-        },
-        "top": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-vanadium-grey-metallic/top.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Vanadium Grey Metallic — Сверху"
-        },
-        "front": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-vanadium-grey-metallic/front.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Vanadium Grey Metallic — Спереди"
-        },
-        "rear": {
-          "src": "panamera_google_assistant_assets/generated-renders/popular-vanadium-grey-metallic/rear.jpg",
-          "source": "Generated preview from official Porsche Volcano Grey Metallic render and body mask",
-          "alt": "Preview render of Panamera 4 in Vanadium Grey Metallic — Сзади"
+          "src": "panamera_google_assistant_assets/ai-reference/popular-vanadium-grey-metallic/side.jpg",
+          "source": "AI reference side preview based on Porsche Vanadium Grey Metallic color reference; no current official Panamera render found in checked Porsche configurator regions.",
+          "alt": "AI reference side preview of Panamera in Vanadium Grey Metallic"
         }
-      }
+      },
+      "viewPolicy": "side-only"
     }
   ]
 }
