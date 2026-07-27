@@ -12,10 +12,11 @@
 
 ## Что внутри
 
-- 81 цвет, до 6 ракурсов (для заводских/официальных цветов доступны все 6 ракурсов; для PTS показывается официальный доступный Porsche side-render).
-- 17 заводских/официальных цветов — точные Porsche factory renders (Crayon использует тот же Porsche-код 3H, что и Chalk/Kreide).
-- 59 PTS цветов — официальные Porsche Paint to Sample Panamera renders.
-- 1 PTS AI reference и 4 AI reference — качественные side-only preview на базе Porsche color reference, пока нет подтвержденного Porsche Panamera render.
+- 81 цвет, все 6 ракурсов доступны для каждого цвета.
+- 17 заводских/официальных цветов — точные Porsche Panamera factory renders во всех 6 ракурсах (Crayon использует тот же Porsche-код 3H, что и Chalk/Kreide).
+- Vanadium Grey Metallic / Vanadiumgraumetallic добавлен в Factory как цвет актуальной 911; для Panamera строится во всех 6 ракурсах через base+mask render, потому что точный Panamera PRS-render для 1H/M7B не найден.
+- 59 PTS цветов — официальный Porsche Paint to Sample Panamera side-render плюс generated preview для остальных ракурсов.
+- 1 PTS AI reference и 3 AI reference — reference side preview плюс generated preview для остальных ракурсов, пока нет подтвержденного Porsche Panamera render.
 - Фильтры (Factory / PTS / Синие / Зелёные / Красные / Серые / Тёмные / Popular / Избранное), поиск, лента цветов.
 - Избранное (localStorage), fullscreen, «Поделиться» (нативный share на телефоне), копирование выбора.
 - URL-hash сохраняет цвет и ракурс → ссылку можно слать в Telegram.

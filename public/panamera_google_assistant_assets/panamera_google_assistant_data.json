@@ -228,6 +228,18 @@
       }
     },
     {
+      "id": "factory-vanadium-grey-metallic",
+      "code": "1H / M7B",
+      "name": "Vanadium Grey Metallic",
+      "category": "Factory 911",
+      "kind": "factory",
+      "featured": true,
+      "hex": "#4d5254",
+      "swatch": "panamera_google_assistant_assets/swatches/popular-vanadium-grey-metallic.jpg",
+      "porsche_url": "https://models.porsche.com/en-US/model-start/911",
+      "images": {}
+    },
+    {
       "id": "2Y",
       "code": "2Y",
       "name": "Carrara White Metallic",
@@ -759,8 +771,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M5S_LACK_YACHTINGBLAUMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Yachting Blue Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-fountain-blue-metallic",
@@ -778,8 +789,7 @@
           "source": "https://media.porsche.com/20250321/LSE_5FK_LACK_FOUNTAINBLUEMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Fountain Blue Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-gulf-blue",
@@ -797,8 +807,7 @@
           "source": "https://media.porsche.com/20250321/LSE_328_LACK_HELLBLAU-MODERNE-AUSFUEHRUNG_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Gulf Blue"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-miami-blue",
@@ -816,8 +825,7 @@
           "source": "https://media.porsche.com/20250923_renderings/LSE_M5C_LACK_MIAMIBLAU_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Miami Blue"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-riviera-blue",
@@ -835,8 +843,7 @@
           "source": "https://media.porsche.com/20250321/LSE_39E_LACK_RIVIERABLAU_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Riviera Blue"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-mexico-blue",
@@ -854,8 +861,7 @@
           "source": "https://media.porsche.com/20250321/LSE_336_LACK_MEXICOBLAU_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Mexico Blue"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-voodoo-blue",
@@ -873,8 +879,7 @@
           "source": "https://media.porsche.com/20250321/LSE_Z12_LACK_VOODOOBLUE_5VL_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Voodoo Blue"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-maritime-blue",
@@ -892,8 +897,7 @@
           "source": "https://media.porsche.com/20250321/LSE_38B_LACK_MARITIMBLAU_5MB_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Maritime Blue"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-aetna-blue",
@@ -911,8 +915,7 @@
           "source": "https://media.porsche.com/20250321/LSE_Y31_LACK_AETNABLUE_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Aetna Blue"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-944-cobalt-blue-metallic",
@@ -930,8 +933,7 @@
           "source": "https://media.porsche.com/20250321/LSE_3C8_LACK_COBALTBLAUMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in 944 Cobalt Blue Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-gulf-orange",
@@ -949,8 +951,7 @@
           "source": "https://media.porsche.com/20250321/LSE_2G0_Lack_gulforange_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Gulf Orange"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-viper-green",
@@ -968,8 +969,7 @@
           "source": "https://media.porsche.com/20250321/LSE_225_LACK_VIPERGRUEN_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Viper Green"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-brewster-green",
@@ -987,8 +987,7 @@
           "source": "https://media.porsche.com/20250321/LSE_22B_LACK_BREWSTERGREEN_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Brewster Green"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-british-racing-green",
@@ -1006,8 +1005,7 @@
           "source": "https://media.porsche.com/20250321/LSE_21D_LACK_BRITISH_RACINGGREEN_GB0_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in British Racing Green"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-speed-yellow",
@@ -1025,8 +1023,7 @@
           "source": "https://media.porsche.com/20250321/LSE_12H_LACK_SPEEDGELB_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Speed Yellow"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-lava-orange",
@@ -1044,8 +1041,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M2A_LACK_LAVAORANGE_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Lava Orange"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-guards-red-indischrot",
@@ -1063,8 +1059,7 @@
           "source": "https://media.porsche.com/20250321/LSE_84A_LACK_INDISCHROT_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Guards Red / Indischrot"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-viola-metallic",
@@ -1082,8 +1077,7 @@
           "source": "https://media.porsche.com/20250321/LSE_3AE_LACK_VIOLAMETALLIC_4VN_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Viola Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-ultraviolet",
@@ -1101,8 +1095,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M4A_LACK_ULTRAVIOLETT_UNI_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Ultraviolet"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-gt-silver-metallic",
@@ -1120,8 +1113,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M7Z_LACK_GT-SILBERMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in GT Silver Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-absolutred",
@@ -1139,8 +1131,7 @@
           "source": "https://media.porsche.com/20250321/LSE_Y3F_LACK_ABSOLUTROT_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Absolutred"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-agate-grey-metallic",
@@ -1158,8 +1149,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M7S_LACK_ACHATGRAUMETALLIC_METALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Agate Grey Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-amethyst-metallic",
@@ -1177,8 +1167,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M4Z_LACK_AMETHYSTMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Amethyst Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-anthrazitbrown-metallic",
@@ -1196,8 +1185,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M8S_LACK_ANTHRAZITBRAUNMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Anthrazitbrown Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-arenared-metallic",
@@ -1215,8 +1203,7 @@
           "source": "https://media.porsche.com/20250321/LSE_84S_LACK_ARENAROT_METALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Arenared Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-auratiumgreen",
@@ -1234,8 +1221,7 @@
           "source": "https://media.porsche.com/20250321/LSE_210_LACK_AURATIUMGRUEN_6AU_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Auratiumgreen"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-barnato-green",
@@ -1253,8 +1239,7 @@
           "source": "https://media.porsche.com/20250321/LSE_K6A_LACK_BARNATOGREEN_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Barnato Green"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-basaltblack-metallic",
@@ -1272,8 +1257,7 @@
           "source": "https://media.porsche.com/20250321/LSE_C9Z_LACK_BASALTSCHWARZMETALLIC_2304_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Basaltblack Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-carbon-grey-metallic",
@@ -1291,8 +1275,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M9Z_LACK_CARBONGRAUMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Carbon Grey Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-dunkel-blue-metallic",
@@ -1310,8 +1293,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M5X_LACK_DUNKELBLAUMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Dunkel Blue Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-dunkel-olive-metallic",
@@ -1329,8 +1311,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M6X_LACK_DUNKELOLIVEMETALLIC_METALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Dunkel Olive Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-emerald-green-metallic",
@@ -1348,8 +1329,7 @@
           "source": "https://media.porsche.com/20250321/LSE_2G6_LACK_SMARAGDGR_NMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Emerald Green Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-fjordgreen",
@@ -1367,8 +1347,7 @@
           "source": "https://media.porsche.com/20250321/LSE_R705_LACK_FJORDGREEN_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Fjordgreen"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-goldbronze-metallic",
@@ -1386,8 +1365,7 @@
           "source": "https://media.porsche.com/20250321/LSE_Z52_LACK_GOLDBRONCEMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Goldbronze Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-graphite-blue-metallic",
@@ -1405,8 +1383,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M5G_LACK_GRAPHITBLAUMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Graphite Blue Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-grey-black",
@@ -1424,8 +1401,7 @@
           "source": "https://media.porsche.com/20250321/LSE_7GS_LACK_GRAUSCHWARZ_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Grey Black"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-grigio-campovolo",
@@ -1443,8 +1419,7 @@
           "source": "https://media.porsche.com/20250321/LSE_Y99_LACK_GRIGIOCAMPOVOLO_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Grigio Campovolo"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-grigio-telesto-metallic",
@@ -1462,8 +1437,7 @@
           "source": "https://media.porsche.com/20250321/LSE_Z69_LACK_GRIGIOTELESTOMETALLIC_7GG_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Grigio Telesto Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-hell-oxford-grey",
@@ -1481,8 +1455,7 @@
           "source": "https://media.porsche.com/20250321/LSE_Y62_LACK_HELLOXFORDGRAU_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Hell Oxford Grey"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-irish-green",
@@ -1500,8 +1473,7 @@
           "source": "https://media.porsche.com/20250321/LSE_Y79_LACK_IRISHGREEN_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Irish Green"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-jet-green-metallic",
@@ -1519,8 +1491,7 @@
           "source": "https://media.porsche.com/20250321/LSE_Z6H_LACK_JETGRUENMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Jet Green Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-lago-green-metallic",
@@ -1538,8 +1509,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M6W_LACK_LAGOGRUENMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Lago Green Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-macadamia-metallic",
@@ -1557,8 +1527,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M8W_LACK_MACADAMIAMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Macadamia Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-mahagoni-metallic",
@@ -1576,8 +1545,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M8Y_LACK_MAHAGONIMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Mahagoni Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-malachite-green-metallic",
@@ -1595,8 +1563,7 @@
           "source": "https://media.porsche.com/20250321/LSE_2B5_LACK_MALACHITGR_NMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Malachite Green Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-meteor-grey-metallic",
@@ -1614,8 +1581,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M7W_LACK_METEORGRAUMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Meteor Grey Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-mode-grey",
@@ -1633,8 +1599,7 @@
           "source": "https://media.porsche.com/20250321/LSE_61H_LACK_MODEGRAU_7MG_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Mode Grey"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-monsun-grey-metallic",
@@ -1652,8 +1617,7 @@
           "source": "AI reference side preview based on Porsche Monsun Grey Metallic PTS color data; Porsche media currently provides Cayenne/material reference but no Panamera side render.",
           "alt": "AI reference side preview of Panamera in Monsun Grey Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-moonlight-blue-metallic",
@@ -1671,8 +1635,7 @@
           "source": "https://media.porsche.com/20250321/LSE_C5M_LACK_MOONLIGHTBLUEMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Moonlight Blue Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-nardo-grey",
@@ -1690,8 +1653,7 @@
           "source": "https://media.porsche.com/20250321/LSE_Y7C_LACK_NARDOGRAU_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Nardo Grey"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-oak-green-metallic",
@@ -1709,8 +1671,7 @@
           "source": "https://media.porsche.com/20250321/LSE_22L_LACK_OAKGRUEN_60K_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Oak Green Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-olive-green",
@@ -1728,8 +1689,7 @@
           "source": "https://media.porsche.com/20250321/LSE_274_LACK_OLIVEGRUEN_60G_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Olive Green"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-parliament-grey-metallic",
@@ -1747,8 +1707,7 @@
           "source": "https://media.porsche.com/20250321/LSE_W65_LACK_WESTMINSTERGREY_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Parliament Grey Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-porsche-racing-green-metallic",
@@ -1766,8 +1725,7 @@
           "source": "https://media.porsche.com/20250321/LSE_22G_LACK_RACINGGREENMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Porsche Racing Green Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-pure-white",
@@ -1785,8 +1743,7 @@
           "source": "https://media.porsche.com/20250321/LSE_C9A_LACK_PUREWHITE_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Pure White"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-purpurit-metallic",
@@ -1804,8 +1761,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M4W_LACK_PUPURITMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Purpurit Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-racingred",
@@ -1823,8 +1779,7 @@
           "source": "https://media.porsche.com/20250321/LSE_Y81_LACK_ROSSOCORSA_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Racingred"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-sapphire-blue-metallic",
@@ -1842,8 +1797,7 @@
           "source": "https://media.porsche.com/20250321/LSE_M5J_LACK_SAPHIRBLAUMETALLIC_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Sapphire Blue Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-schiefer-grey-6601",
@@ -1861,8 +1815,7 @@
           "source": "https://media.porsche.com/20250321/LSE_615_LACK_SCHIEFERGRAU_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Schiefer Grey 6601"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "pts-schiefer-grey-7015",
@@ -1880,8 +1833,7 @@
           "source": "https://media.porsche.com/20250321/LSE_Y97_LACK_SCHIEFERGRAU_RAL7015_Panamera_Static_Bg_alpha.png",
           "alt": "Official Porsche Paint to Sample Panamera render in Schiefer Grey 7015"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "popular-arctic-grey",
@@ -1899,8 +1851,7 @@
           "source": "AI reference side preview based on Porsche Arctic Grey / Arktikgrau color reference; no current official Panamera render found in checked Porsche configurator regions.",
           "alt": "AI reference side preview of Panamera in Arctic Grey"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "popular-copper-ruby-metallic",
@@ -1918,8 +1869,7 @@
           "source": "AI reference side preview based on Porsche Copper Ruby Metallic color reference; no current official Panamera render found in checked Porsche configurator regions.",
           "alt": "AI reference side preview of Panamera in Copper Ruby Metallic"
         }
-      },
-      "viewPolicy": "side-only"
+      }
     },
     {
       "id": "popular-crayon",
@@ -1980,27 +1930,7 @@
           "source": "AI reference side preview based on Porsche Montego Blue Metallic color reference; current live pre-config image was not available as a downloadable Panamera render.",
           "alt": "AI reference side preview of Panamera in Montego Blue Metallic"
         }
-      },
-      "viewPolicy": "side-only"
-    },
-    {
-      "id": "popular-vanadium-grey-metallic",
-      "code": "1H / M7B",
-      "name": "Vanadium Grey Metallic",
-      "category": "AI reference",
-      "kind": "popular",
-      "featured": true,
-      "hex": "#4d5254",
-      "swatch": "panamera_google_assistant_assets/swatches/popular-vanadium-grey-metallic.jpg",
-      "porsche_url": "https://configurator.porsche.com/en-US/mode/model/YAABA1",
-      "images": {
-        "side": {
-          "src": "panamera_google_assistant_assets/ai-reference/popular-vanadium-grey-metallic/side.jpg",
-          "source": "AI reference side preview based on Porsche Vanadium Grey Metallic color reference; no current official Panamera render found in checked Porsche configurator regions.",
-          "alt": "AI reference side preview of Panamera in Vanadium Grey Metallic"
-        }
-      },
-      "viewPolicy": "side-only"
+      }
     }
   ]
 }
